@@ -1,0 +1,42 @@
+/*
+  Light grey (background): #d0d3d6 
+  Deep blue (link color): #1d2542
+  Lavender (headings): #ad74cf
+  Mint green (link hover): #4fe3c1
+  Light salmon (table): #ab5d57
+*/
+
+body {
+  background-color: #d0d3d6;
+  padding: 0 24px 36px 24px;
+  font-size: 18px;
+}
+
+a {
+  color: #1d2542;
+}
+
+a:hover {
+  color: #4fe3c1;
+}
+
+h1, h2 {
+  color: #ad74cf;
+}
+
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border: #ab5d57 solid 3px;
+  padding: 8px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+p.picture {
+  text-align: center;
+}
